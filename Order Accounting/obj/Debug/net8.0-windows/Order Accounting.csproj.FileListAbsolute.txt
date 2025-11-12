@@ -124,3 +124,10 @@ C:\Users\tagie\OneDrive\Desktop\projs\Order Accounting\Order Accounting\bin\Debu
 C:\Users\tagie\OneDrive\Desktop\projs\Order Accounting\Order Accounting\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
 C:\Users\tagie\OneDrive\Desktop\projs\Order Accounting\Order Accounting\bin\Debug\net8.0-windows\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
 C:\Users\tagie\OneDrive\Desktop\projs\Order Accounting\Order Accounting\obj\Debug\net8.0-windows\GeneratedInternalTypeHelper.g.cs
+C:\Users\tagie\OneDrive\Desktop\projs\Order Accounting\Order Accounting\obj\Debug\net8.0-windows\Order Accounting.sourcelink.json
+C:\Users\tagie\OneDrive\Desktop\projs\Order Accounting\Order Accounting\bin\Debug\net8.0-windows\System.Data.SqlClient.dll
+C:\Users\tagie\OneDrive\Desktop\projs\Order Accounting\Order Accounting\bin\Debug\net8.0-windows\runtimes\win-arm64\native\sni.dll
+C:\Users\tagie\OneDrive\Desktop\projs\Order Accounting\Order Accounting\bin\Debug\net8.0-windows\runtimes\win-x64\native\sni.dll
+C:\Users\tagie\OneDrive\Desktop\projs\Order Accounting\Order Accounting\bin\Debug\net8.0-windows\runtimes\win-x86\native\sni.dll
+C:\Users\tagie\OneDrive\Desktop\projs\Order Accounting\Order Accounting\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+C:\Users\tagie\OneDrive\Desktop\projs\Order Accounting\Order Accounting\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Data.SqlClient.dll

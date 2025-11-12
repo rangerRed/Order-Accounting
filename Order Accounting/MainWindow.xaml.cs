@@ -1,4 +1,5 @@
-﻿using System.Windows;
+﻿using Order_Accounting.Models;
+using System.Windows;
 
 namespace Order_Accounting
 {
@@ -7,7 +8,6 @@ namespace Order_Accounting
         public MainWindow()
         {
             InitializeComponent();
-
         }
     }
 }

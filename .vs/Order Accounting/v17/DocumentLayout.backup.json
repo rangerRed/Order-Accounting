@@ -3,12 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\tagie\\OneDrive\\Desktop\\projs\\Order Accounting\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{2F14FF54-C3FF-48E4-B965-9B164D1DCA6C}|Order Accounting\\Order Accounting.csproj|c:\\users\\tagie\\onedrive\\desktop\\projs\\order accounting\\order accounting\\viewmodels\\orderviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2F14FF54-C3FF-48E4-B965-9B164D1DCA6C}|Order Accounting\\Order Accounting.csproj|solutionrelative:order accounting\\viewmodels\\orderviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{2F14FF54-C3FF-48E4-B965-9B164D1DCA6C}|Order Accounting\\Order Accounting.csproj|c:\\users\\tagie\\onedrive\\desktop\\projs\\order accounting\\order accounting\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F14FF54-C3FF-48E4-B965-9B164D1DCA6C}|Order Accounting\\Order Accounting.csproj|solutionrelative:order accounting\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2F14FF54-C3FF-48E4-B965-9B164D1DCA6C}|Order Accounting\\Order Accounting.csproj|c:\\users\\tagie\\onedrive\\desktop\\projs\\order accounting\\order accounting\\viewmodels\\customerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2F14FF54-C3FF-48E4-B965-9B164D1DCA6C}|Order Accounting\\Order Accounting.csproj|solutionrelative:order accounting\\viewmodels\\customerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{2F14FF54-C3FF-48E4-B965-9B164D1DCA6C}|Order Accounting\\Order Accounting.csproj|c:\\users\\tagie\\onedrive\\desktop\\projs\\order accounting\\order accounting\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F14FF54-C3FF-48E4-B965-9B164D1DCA6C}|Order Accounting\\Order Accounting.csproj|solutionrelative:order accounting\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F14FF54-C3FF-48E4-B965-9B164D1DCA6C}|Order Accounting\\Order Accounting.csproj|c:\\users\\tagie\\onedrive\\desktop\\projs\\order accounting\\order accounting\\models\\orderaccountingcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F14FF54-C3FF-48E4-B965-9B164D1DCA6C}|Order Accounting\\Order Accounting.csproj|solutionrelative:order accounting\\models\\orderaccountingcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -27,27 +31,40 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "OrderViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\tagie\\OneDrive\\Desktop\\projs\\Order Accounting\\Order Accounting\\ViewModels\\OrderViewModel.cs",
-              "RelativeDocumentMoniker": "Order Accounting\\ViewModels\\OrderViewModel.cs",
-              "ToolTip": "C:\\Users\\tagie\\OneDrive\\Desktop\\projs\\Order Accounting\\Order Accounting\\ViewModels\\OrderViewModel.cs",
-              "RelativeToolTip": "Order Accounting\\ViewModels\\OrderViewModel.cs",
-              "ViewState": "AgIAABsAAAAAAAAAAAA5wFEAAAA6AAAAAAAAAA==",
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\tagie\\OneDrive\\Desktop\\projs\\Order Accounting\\Order Accounting\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Order Accounting\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\tagie\\OneDrive\\Desktop\\projs\\Order Accounting\\Order Accounting\\MainWindow.xaml.cs*",
+              "RelativeToolTip": "Order Accounting\\MainWindow.xaml.cs*",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAiwAoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-12T17:14:59.978Z",
+              "WhenOpened": "2025-11-12T20:26:53.197Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OrderAccountingContext.cs",
+              "DocumentMoniker": "C:\\Users\\tagie\\OneDrive\\Desktop\\projs\\Order Accounting\\Order Accounting\\Models\\OrderAccountingContext.cs",
+              "RelativeDocumentMoniker": "Order Accounting\\Models\\OrderAccountingContext.cs",
+              "ToolTip": "C:\\Users\\tagie\\OneDrive\\Desktop\\projs\\Order Accounting\\Order Accounting\\Models\\OrderAccountingContext.cs",
+              "RelativeToolTip": "Order Accounting\\Models\\OrderAccountingContext.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAwCIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T20:16:46.146Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "CustomerViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\tagie\\OneDrive\\Desktop\\projs\\Order Accounting\\Order Accounting\\ViewModels\\CustomerViewModel.cs",
-              "RelativeDocumentMoniker": "Order Accounting\\ViewModels\\CustomerViewModel.cs",
-              "ToolTip": "C:\\Users\\tagie\\OneDrive\\Desktop\\projs\\Order Accounting\\Order Accounting\\ViewModels\\CustomerViewModel.cs",
-              "RelativeToolTip": "Order Accounting\\ViewModels\\CustomerViewModel.cs",
-              "ViewState": "AgIAAIkAAAAAAAAAAAAqwJgAAAAAAAAAAAAAAA==",
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\tagie\\OneDrive\\Desktop\\projs\\Order Accounting\\Order Accounting\\App.xaml.cs",
+              "RelativeDocumentMoniker": "Order Accounting\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\tagie\\OneDrive\\Desktop\\projs\\Order Accounting\\Order Accounting\\App.xaml.cs*",
+              "RelativeToolTip": "Order Accounting\\App.xaml.cs*",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABQAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-12T14:09:09.631Z",
+              "WhenOpened": "2025-11-12T20:12:59.447Z",
               "EditorCaption": ""
             }
           ]
