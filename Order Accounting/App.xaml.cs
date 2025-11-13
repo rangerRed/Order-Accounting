@@ -15,9 +15,7 @@ namespace Order_Accounting
 
             using (var context = new OrderAccountingContext())
             {
-                    
-                context.Database.EnsureDeleted(); 
-                context.Database.EnsureCreated();
+                context.Database.EnsureCreated(); 
             }
 
             base.OnStartup(e);

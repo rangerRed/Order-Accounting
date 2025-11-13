@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Order Accounting")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9c0d12c200726d6361ebf35d05129ca3cf273860")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+938e6339a422dd41e30bec3d10ded5f205b943e7")]
 [assembly: System.Reflection.AssemblyProductAttribute("Order Accounting")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Order Accounting")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
